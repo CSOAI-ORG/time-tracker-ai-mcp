@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/time-tracker-ai-mcp -->
-[![MCP Scorecard: 86/100](https://img.shields.io/badge/proofof.ai-86%2F100-5b21b6)](https://proofof.ai/scorecard/time-tracker-ai-mcp.html)
 
 # Time Tracker Ai MCP
 
@@ -12,7 +11,6 @@ mcp-name: io.github.CSOAI-ORG/time-tracker-ai-mcp
 # Time Tracker Ai
 
 [![PyPI](https://img.shields.io/pypi/v/time-tracker-ai-mcp)](https://pypi.org/project/time-tracker-ai-mcp/) [![Python](https://img.shields.io/pypi/pyversions/time-tracker-ai-mcp)](https://pypi.org/project/time-tracker-ai-mcp/)
-
 
 > By [MEOK AI Labs](https://meok.ai) — Track work time with start/stop timers, log entries, and generate reports. By MEOK AI Labs.
 
@@ -98,11 +96,8 @@ Build something that touches users? You need compliance. MEOK ships 38 governanc
 npx meok-setup --pack governance
 ```
 
-
 → Full catalogue: [councilof.ai](https://councilof.ai)
 → MEOK AI Labs: [meok.ai](https://meok.ai)
-
-
 
 ## Configuration
 
